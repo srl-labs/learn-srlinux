@@ -23,7 +23,7 @@ The main stage of the YANG Browser view is the Path Browser as it is the most ef
 
 ## Path Browser
 
-As was discussed before, SR Linux is a fully modeled system with its configuration and state data entirely covered with YANG models. Consequently, to access any data for configuration or state, one needs to follow the YANG model. Effectively searching for those YANG-based access paths is key to rapid development and operations. For example, how to tell which one to use to get IPv4 statistics of an interface?
+As was discussed before, SR Linux is a fully modeled system with its configuration data, state data and operational commands entirely covered with YANG models. Consequently, to access any data for configuration or state, or to issue commands, one needs to follow the YANG model. Effectively searching for those YANG-based access paths is key to rapid development and operations. For example, how to tell which one to use to get IPv4 statistics of an interface?
 
 With the Path Browser, it is possible to search through the entire SR Linux YANG model and extract the paths to the leafs of interest. The Path Browser area is composed of a few key elements:
 
